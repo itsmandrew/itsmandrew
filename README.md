@@ -10,7 +10,7 @@
 - My favorite basketball player is LeBron James and Wemby
 
 ### 💼 Experience
-- Software Engineer Intern @ SoFi (June 2025 - Present)
+- Software Engineer Intern @ SoFi (June 2025 - September 2025)
 - Software Engineer Intern @ Tesla (December 2024 - May 2025)
 - Software Engineer Intern @ Ingram Micro (June 2024 - December 2024)
 - Lab Assistant @ UCI - Data Structures & Algorithms (Apr 2023 - Jun 2023)
