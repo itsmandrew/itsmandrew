@@ -6,10 +6,11 @@
 
 ### 🌱 About Me
 - I'm from Los Angeles, California
-- Interested in distributed systems, backend systems, and Golang :3
+- Interested in distributed systems, backend systems, and AI infra :3
 - My favorite basketball player is LeBron James and Wemby
 
 ### 💼 Experience
+- Software Engineer @ SoFi (May 2026 - Present)
 - Software Engineer Intern @ SoFi (June 2025 - September 2025)
 - Software Engineer Intern @ Tesla (December 2024 - May 2025)
 - Software Engineer Intern @ Ingram Micro (June 2024 - December 2024)
@@ -83,9 +84,6 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" height="35" alt="redis logo"  />
   <img width="18" />
   <img src="https://skillicons.dev/icons?i=kafka" height="35" alt="apachekafka logo"  />
-  <img width="18" />
-  <img src="https://cdn.simpleicons.org/amazonwebservices/FF9900" height="35" alt="amazonwebservices logo"  />
-  <img width="18" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" height="35" alt="googlecloud logo"  />
   <img width="18" />
 </div>
