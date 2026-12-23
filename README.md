@@ -6,7 +6,7 @@
 
 ### 🌱 About Me
 - I'm from Los Angeles, California
-- Interested in distributed systems, backend systems, and AI infra :3
+- Interested in distributed systems, backend systems, and cli/tui's
 - My favorite basketball player is LeBron James and Wemby
 
 ### 💼 Experience
